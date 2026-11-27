@@ -16,6 +16,30 @@
     flex-shrink: 0;
 }
 
+
+
+/* Tablet */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 250px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .sidebar {
+        width: 200px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .sidebar {
+        width: 160px;
+        padding: 5px;
+    }
+}
+
 /* Buttons */
 .sidebar button {
     display: flex;
